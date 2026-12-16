@@ -1,6 +1,6 @@
 apiVersion: apps/v1
 kind: Deployment
-mentadata: 
+metadata: 
   name: demo-app
   labels:
     app: demo-app
