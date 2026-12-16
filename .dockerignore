@@ -1,0 +1,8 @@
+.git
+.github
+__pycache__
+*.pyc 
+.veny
+test_app.py 
+k8s
+Jenkinsfile
